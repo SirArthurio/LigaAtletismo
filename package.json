@@ -5,8 +5,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "predeploy": "npm run build",
@@ -25,7 +25,6 @@
     "@react-pdf/renderer": "^4.1.4",
     "axios": "^1.7.5",
     "date-fns": "^4.1.0",
-
     "framer-motion": "^11.3.6",
     "lucide-react": "^0.460.0",
     "react": "^18.3.1",
